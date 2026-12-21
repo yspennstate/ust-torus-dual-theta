@@ -1,5 +1,7 @@
 # The superbase of a uniform spanning tree on a torus
 
+The paper: [main.pdf](paper/main.pdf)
+
 Paper and programs for a numerical study of the question of Lyons (Publ. Math. IHES 98 (2003), Section 12) and
 Schramm (ICM 2006, Problem 6.2): the law of the homology classes carried by the dual of a uniform spanning tree on a
 fine grid approximation of a torus, and its limit as the mesh tends to zero.
