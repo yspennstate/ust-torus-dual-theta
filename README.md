@@ -1,5 +1,7 @@
 # The superbase of a uniform spanning tree on a torus
 
+Zenodo: [doi:10.5281/zenodo.24348907](https://doi.org/10.5281/zenodo.24348907) (all versions).
+
 The paper: [main.pdf](paper/main.pdf)
 
 Paper and programs for a numerical study of the question of Lyons (Publ. Math. IHES 98 (2003), Section 12) and
